@@ -13,3 +13,5 @@ body.editorial-dark{--bg:#111a24;--ink:#edf3f7;--muted:#bdc9d3;--line:#3b4a57;--
 .editorial-dark .index-panel{border-color:var(--ink)}
 .editorial-dark .contact{background:#1d3555;color:#f4f7fb}
 .editorial-dark .contact a{color:#c7dcff}
+
+.editorial-dark .button{color:var(--bg)}
